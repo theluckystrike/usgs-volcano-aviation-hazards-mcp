@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/usgs-volcano-aviation-hazards-mcp",
+  "title": "USGS Volcano Aviation Hazards MCP",
+  "description": "Live USGS HANS volcano alerts, monitored volcanoes, recent notices, and aviation color codes.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/usgs-volcano-aviation-hazards-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/usgs-volcano-aviation-hazards-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usgs-volcano-aviation-hazards-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
